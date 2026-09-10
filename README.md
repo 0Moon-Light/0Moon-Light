@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm MoonLight</h1>
+<h1 align="center">Hi 👋, I'm Hades</h1>
 
 <h3 align="center">Building fast & beautiful websites that actually convert 🚀</h3>
 
