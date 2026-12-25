@@ -1,67 +1,98 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0c,100:141418&height=140&section=header&text=0Moon-Light&fontSize=44&fontColor=f5f5f7&fontAlignY=44&desc=Founder%20%40%20Collider%20Labs%20%C2%B7%20Looped%20Hybrid%20LLMs%20%26%20RLVR&descSize=16&descAlignY=68&descColor=a1a1aa" width="100%" />
+<img src="./assets/banner.png" width="100%" alt="Hades!" />
+
+<br/>
+
+<img src="https://img.shields.io/github/stars/0Moon-Light?style=flat-square&label=STARS&labelColor=0a0a0c&color=18181b&logo=github&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/github/followers/0Moon-Light?style=flat-square&label=FOLLOWERS&labelColor=0a0a0c&color=18181b&logo=github&logoColor=white" />
+&nbsp;
+<img src="https://img.shields.io/badge/REPOS-5-18181b?style=flat-square&labelColor=0a0a0c&logo=git&logoColor=white" />
 
 </div>
 
-<p align="center">
-  <b>16-year-old independent AI researcher & systems builder in Poland.</b><br/>
-  Building <b>Collider Labs</b> — dynamic-loop hybrid LLMs, minimal KV-cache architectures,<br/>
-  and verifiable RLVR environments for fast, local-first models (<code>&le; 4B</code>).
-</p>
+<h2 align="center">Know About Me</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Looped%20Hybrid%20LLMs-111113?style=flat-square&labelColor=0a0a0c&color=27272a" />
-  <img src="https://img.shields.io/badge/Research-RLVR%20%26%20Latent%20Reasoning-111113?style=flat-square&labelColor=0a0a0c&color=27272a" />
-  <img src="https://img.shields.io/badge/Hardware-1%C3%97%20RTX%205060%20Ti%20(16GB)-111113?style=flat-square&labelColor=0a0a0c&color=27272a" />
-  <img src="https://img.shields.io/badge/Open%20to-Grants%20%26%20Collabs-111113?style=flat-square&labelColor=0a0a0c&color=27272a" />
-</p>
+<table>
+<tr>
+<td width="30%" align="center">
+  <img src="./assets/brain.png" width="210" alt="Brain" />
+</td>
+<td width="70%">
+  <h3>Hey there! I'm Hades</h3>
+  <p>
+    16-year-old independent AI researcher in Poland running <b>Collider Labs</b> off a single <code>RTX 5060 Ti (16 GB)</code> and an unhealthy obsession with minimalist dark themes.
+    By day, I design looped hybrid LLMs and shrink KV-caches down to the bone.
+    By night, I write PyTorch, Triton, and Rust harnesses to kill bad hypotheses before they waste a single minute of GPU time.
+    Fair ablations over hype — I publish what won <i>and</i> what broke.
+  </p>
+</td>
+</tr>
+</table>
 
----
+<br/>
 
-### Active Research — Collider Labs
+<h2>Top Projects <sub>(built to punch way above their VRAM)</sub></h2>
 
-| Project | Summary | Verified Signal |
-|---|---|---|
-| **`EIDOS-R-2B`** | Zero-loss looped adaptation of `Qwen3.5-2B` (`U-MoLT-CT1` + `H-LPT` shared `1×` KV-cache + `LoRA` + `RLVR`) | `0.0` BF16 parity at `K=1`; **`PoLEMOS v4`: `0.150 → 0.2875` (`+13.75 pp`)** after `CT1 50M` (`K=2`) |
-| **`EIDOS-Pure v7 / v8 Lite`** | From-scratch looped hybrid (`Gated DeltaNet + MLA + Engram`) trained on a single consumer GPU | **`5.65×` smaller KV-cache** at `100M` (`2.67×` at `30M`); `H-LPT` kept, `LoopMTP`/`J_k`/`NorMuon`/`AttnRes` killed in `50M A/B` |
-| **`PoLEMOS v4`** | Procedural verifiable RLVR gym (`python3 -I` sandbox, adaptive frontier, `13-gram` decontamination) | Built to push small reasoning & multi-turn code-repair agents; `verifiers.v1`-ready |
-
-> **Research discipline:** one variable per A/B · CPU/toy screening before GPU · publish both wins *and* killed hypotheses · fixed eval shapes & `13-gram` decontamination.
-
----
-
-### Selected Public Repositories
-
-- **[`kl-budget-arbitrator`](https://github.com/0Moon-Light/kl-budget-arbitrator)** — Probabilistic ensemble framework weighting experts via risk-aware metrics and KL-divergence consensus to curb overconfident hallucinations.
-- **[`Residual-Feedback-LZ-NN`](https://github.com/0Moon-Light/Residual-Feedback-LZ-NN)** — Experimental neural architecture exploring residual feedback loops in Python.
-
----
-
-### Stack
+<table>
+<tr>
+<td width="72%">
 
 <p>
-  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-18181b?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Triton%20%2F%20CUDA-18181b?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-18181b?style=flat-square&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%20%2F%20C++-18181b?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-18181b?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux%20(Arch%2FCachyOS)-18181b?style=flat-square&logo=archlinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ghidra%20%2F%20GDB-18181b?style=flat-square&logo=gnu&logoColor=white" />
+  <img src="https://img.shields.io/badge/EIDOS--R--2B-0a0a0c?style=flat-square&logo=pytorch&logoColor=white" />
+  &nbsp; Looped hybrid adaptation of <code>Qwen3.5-2B</code> (<code>H-LPT</code> shared <code>1×</code> KV-cache + <code>RLVR</code>) — <code>0.0</code> parity at <code>K=1</code>, <b>+13.75 pp</b> on PoLEMOS v4 after 50M tokens.
 </p>
 
----
+<p>
+  <img src="https://img.shields.io/badge/EIDOS--PURE%20V8-0a0a0c?style=flat-square&logo=nvidia&logoColor=white" />
+  &nbsp; From-scratch looped hybrid (<code>DeltaNet + MLA + Engram</code>) — <b>5.65× smaller KV-cache</b> at 100M, ruthless 50M A/B ablations on one consumer GPU.
+</p>
 
-### GitHub Activity
+<p>
+  <img src="https://img.shields.io/badge/POLEMOS%20V4-0a0a0c?style=flat-square&logo=python&logoColor=white" />
+  &nbsp; Procedural verifiable RLVR gym (<code>python3 -I</code> sandbox, adaptive frontier, <code>13-gram</code> decontaminated) built for small reasoning & code-repair agents.
+</p>
+
+<p>
+  <a href="https://github.com/0Moon-Light/kl-budget-arbitrator"><img src="https://img.shields.io/badge/KL--ARBITRATOR-0a0a0c?style=flat-square&logo=github&logoColor=white" /></a>
+  &nbsp; Risk-aware probabilistic ensemble weighting experts via KL-divergence consensus to curb overconfident hallucinations.
+</p>
+
+<p>
+  <a href="https://github.com/0Moon-Light/Residual-Feedback-LZ-NN"><img src="https://img.shields.io/badge/LZ--NN-0a0a0c?style=flat-square&logo=github&logoColor=white" /></a>
+  &nbsp; Experimental residual-feedback neural network exploring information flow across depth.
+</p>
+
+</td>
+<td width="28%" align="center">
+  <img src="./assets/flame.png" width="165" alt="Flame" />
+</td>
+</tr>
+</table>
+
+<br/>
+
+<h2 align="center">Connect</h2>
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=0Moon-Light&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f5f5f7&text_color=a1a1aa&icon_color=d4d4d8" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0Moon-Light&layout=compact&hide_border=true&bg_color=0d1117&title_color=f5f5f7&text_color=a1a1aa" />
+  <a href="https://github.com/0Moon-Light"><img src="https://img.shields.io/badge/GITHUB-0a0a0c?style=for-the-badge&logo=github&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://github.com/0Moon-Light?tab=repositories"><img src="https://img.shields.io/badge/REPOS-0a0a0c?style=for-the-badge&logo=git&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://github.com/0Moon-Light?tab=stars"><img src="https://img.shields.io/badge/STARS-0a0a0c?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
 </div>
 
 <br/>
 
+> *Models are never finished. They just get smaller, sharper, and slightly less willing to hallucinate.*
+
+> *Half of real ML research is deleting your own favorite idea after a clean 50M A/B proves it was just noise. The other half is catching a silent `arange(T)` bug at 1 AM.*
+
+<br/>
+
+<h2 align="center">Contribution</h2>
+
 <div align="center">
-  <sub><i>"Understand it down to the gradients and cache lines, or don't claim to understand it."</i></sub>
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=0Moon-Light&bg_color=0d1117&color=a1a1aa&line=f5f5f7&point=ffffff&area=true&area_color=27272a&hide_border=true" alt="Contribution Graph" />
 </div>
