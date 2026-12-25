@@ -1,101 +1,67 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1a2e&height=180&section=header&text=Hi%20👋,%20I'm%20Hades&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Neural%20Networks%20%7C%20Reverse%20Engineering%20%7C%20Systems%20Programming&descSize=16&descAlignY=58" width="100%"/>
-
-<a href="#"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+Neural+Networks+from+scratch;Reverse+Engineering+%26+Low-Level+Systems;C+%7C+Python+%7C+Go+%7C+Rust;Future+goal%3A+MIT+🎓" alt="Typing SVG" /></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0c,100:141418&height=140&section=header&text=0Moon-Light&fontSize=44&fontColor=f5f5f7&fontAlignY=44&desc=Founder%20%40%20Collider%20Labs%20%C2%B7%20Looped%20Hybrid%20LLMs%20%26%20RLVR&descSize=16&descAlignY=68&descColor=a1a1aa" width="100%" />
 
 </div>
 
-<br>
+<p align="center">
+  <b>16-year-old independent AI researcher & systems builder in Poland.</b><br/>
+  Building <b>Collider Labs</b> — dynamic-loop hybrid LLMs, minimal KV-cache architectures,<br/>
+  and verifiable RLVR environments for fast, local-first models (<code>&le; 4B</code>).
+</p>
 
-## 🚀 About Me
-
-<img align="right" src="https://raw.githubusercontent.com/matiassingers/matiassingers/master/img/github.gif" width="280">
-
-- 🧠 I design and build **neural networks** — from scratch, no shortcuts
-- 🔍 I do **reverse engineering** — pulling systems apart to see how they *really* work
-- 💻 Fluent across the stack: **C, Python, Go, Rust** and everything in between
-- 🎯 Long-term goal: getting into **MIT**
-- ⚡ I believe in understanding things down to the bare metal, not just using the API
-- 🌱 Currently deep-diving into low-level optimization and ML systems architecture
-
-<br clear="right">
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Looped%20Hybrid%20LLMs-111113?style=flat-square&labelColor=0a0a0c&color=27272a" />
+  <img src="https://img.shields.io/badge/Research-RLVR%20%26%20Latent%20Reasoning-111113?style=flat-square&labelColor=0a0a0c&color=27272a" />
+  <img src="https://img.shields.io/badge/Hardware-1%C3%97%20RTX%205060%20Ti%20(16GB)-111113?style=flat-square&labelColor=0a0a0c&color=27272a" />
+  <img src="https://img.shields.io/badge/Open%20to-Grants%20%26%20Collabs-111113?style=flat-square&labelColor=0a0a0c&color=27272a" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+### Active Research — Collider Labs
 
-<div align="center">
+| Project | Summary | Verified Signal |
+|---|---|---|
+| **`EIDOS-R-2B`** | Zero-loss looped adaptation of `Qwen3.5-2B` (`U-MoLT-CT1` + `H-LPT` shared `1×` KV-cache + `LoRA` + `RLVR`) | `0.0` BF16 parity at `K=1`; **`PoLEMOS v4`: `0.150 → 0.2875` (`+13.75 pp`)** after `CT1 50M` (`K=2`) |
+| **`EIDOS-Pure v7 / v8 Lite`** | From-scratch looped hybrid (`Gated DeltaNet + MLA + Engram`) trained on a single consumer GPU | **`5.65×` smaller KV-cache** at `100M` (`2.67×` at `30M`); `H-LPT` kept, `LoopMTP`/`J_k`/`NorMuon`/`AttnRes` killed in `50M A/B` |
+| **`PoLEMOS v4`** | Procedural verifiable RLVR gym (`python3 -I` sandbox, adaptive frontier, `13-gram` decontamination) | Built to push small reasoning & multi-turn code-repair agents; `verifiers.v1`-ready |
 
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white)
-
-### Machine Learning & Neural Networks
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### Reverse Engineering & Low-Level Tools
-![Ghidra](https://img.shields.io/badge/Ghidra-9B111E?style=for-the-badge&logo=ghidra&logoColor=white)
-![IDA](https://img.shields.io/badge/IDA%20Pro-3C3C3C?style=for-the-badge&logo=ida&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GDB](https://img.shields.io/badge/GDB-EF4444?style=for-the-badge&logo=gnu&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
-
-</div>
+> **Research discipline:** one variable per A/B · CPU/toy screening before GPU · publish both wins *and* killed hypotheses · fixed eval shapes & `13-gram` decontamination.
 
 ---
 
-## 📊 GitHub Stats
+### Selected Public Repositories
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8B5CF6&icon_color=8B5CF6"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8B5CF6"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0d1117&ring=8B5CF6&fire=8B5CF6"/>
-
-</div>
+- **[`kl-budget-arbitrator`](https://github.com/0Moon-Light/kl-budget-arbitrator)** — Probabilistic ensemble framework weighting experts via risk-aware metrics and KL-divergence consensus to curb overconfident hallucinations.
+- **[`Residual-Feedback-LZ-NN`](https://github.com/0Moon-Light/Residual-Feedback-LZ-NN)** — Experimental neural architecture exploring residual feedback loops in Python.
 
 ---
 
-## 📈 Activity Graph
+### Stack
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=8B5CF6&line=8B5CF6&point=ffffff"/>
-
-</div>
+<p>
+  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-18181b?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Triton%20%2F%20CUDA-18181b?style=flat-square&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-18181b?style=flat-square&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%20%2F%20C++-18181b?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-18181b?style=flat-square&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux%20(Arch%2FCachyOS)-18181b?style=flat-square&logo=archlinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ghidra%20%2F%20GDB-18181b?style=flat-square&logo=gnu&logoColor=white" />
+</p>
 
 ---
 
-## 🌐 Connect With Me
+### GitHub Activity
 
 <div align="center">
-
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=0Moon-Light&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f5f5f7&text_color=a1a1aa&icon_color=d4d4d8" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0Moon-Light&layout=compact&hide_border=true&bg_color=0d1117&title_color=f5f5f7&text_color=a1a1aa" />
 </div>
 
-<br>
+<br/>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0d1117&height=100&section=footer"/>
-
-*"Understand it at the bit level, or don't claim to understand it at all."*
-
+  <sub><i>"Understand it down to the gradients and cache lines, or don't claim to understand it."</i></sub>
 </div>
