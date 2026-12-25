@@ -59,7 +59,7 @@
   <p>
     <code>Python</code> · <code>PyTorch</code> · <code>Triton / CUDA</code> ·
     <code>Rust</code> · <code>C</code> · <code>C++</code> · <code>C#</code> · <code>Go</code><br/>
-    <code>HTML / CSS / JS / TS</code> · <code>Frontend</code> · <code>Linux</code> · <code>Reverse Engineering</code>
+    <code>TS / JS / HTML / CSS</code> · <code>Linux</code> · <code>Reverse Engineering</code>
   </p>
 </div>
 
@@ -73,5 +73,5 @@
 <br/>
 
 <div align="center">
-  <img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=0Moon-Light&bg_color=0d1117&color=71717a&line=e4e4e7&point=ffffff&area=true&area_color=18181b&hide_border=true" alt="" />
+  <img width="94%" src="./assets/contrib.svg" alt="Contribution Graph" />
 </div>
