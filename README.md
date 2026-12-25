@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" width="100%" alt="Hades!" />
+<img src="./assets/banner.png?v=gothic" width="100%" alt="Hades!" />
 
 <br/>
 
