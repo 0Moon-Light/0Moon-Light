@@ -42,7 +42,7 @@
   <h3>Collider Labs &amp; Projects</h3>
   <p><b>EIDOS-R-2B</b> — looped hybrid adaptation of <code>Qwen3.5-2B</code> (<code>H-LPT</code> shared 1× KV-cache, <code>RLVR</code>).</p>
   <p><b>EIDOS v8</b> — from-scratch looped <code>Gated DeltaNet + MLA</code> architecture (5.65× less KV-cache at 100M).</p>
-  <p><b>PoLEMOS v4</b> — procedural verifiable RLVR gym for reasoning and multi-turn code repair.</p>
+  <p><a href="https://github.com/0Moon-Light/PoLEMOS"><b>PoLEMOS</b></a> — open procedural reasoning benchmark and &lt;1 ms deterministic verifiers (<code>ID/OOD</code>, <code>RLVR</code>).</p>
   <p><a href="https://github.com/0Moon-Light/kl-budget-arbitrator"><b>kl-budget-arbitrator</b></a> — risk-aware probabilistic ensemble using KL-divergence consensus.</p>
   <p><a href="https://github.com/0Moon-Light/Residual-Feedback-LZ-NN"><b>Residual-Feedback-LZ-NN</b></a> — experimental residual feedback-loop neural net.</p>
 </td>
